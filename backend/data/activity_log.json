@@ -1,0 +1,2588 @@
+[
+    {
+        "time": "2026-10-10T19:02:21",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8339
+    },
+    {
+        "time": "2026-10-10T19:02:32",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8262
+    },
+    {
+        "time": "2026-10-10T19:02:47",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8793
+    },
+    {
+        "time": "2026-10-10T19:02:59",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8887
+    },
+    {
+        "time": "2026-10-10T19:03:10",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8897
+    },
+    {
+        "time": "2026-10-10T19:06:08",
+        "name": "meghana",
+        "result": "Recognized",
+        "similarity": 0.8727
+    },
+    {
+        "time": "2026-10-10T19:06:20",
+        "name": "meghana",
+        "result": "Recognized",
+        "similarity": 0.8606
+    },
+    {
+        "time": "2026-10-10T19:06:41",
+        "name": "meghana",
+        "result": "Recognized",
+        "similarity": 0.8583
+    },
+    {
+        "time": "2026-10-10T19:07:38",
+        "name": "anusha",
+        "result": "Recognized",
+        "similarity": 0.8735
+    },
+    {
+        "time": "2026-10-10T19:07:50",
+        "name": "anusha",
+        "result": "Recognized",
+        "similarity": 0.826
+    },
+    {
+        "time": "2026-10-10T19:55:26",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7371
+    },
+    {
+        "time": "2026-10-10T19:55:41",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7372
+    },
+    {
+        "time": "2026-10-10T19:55:56",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7962
+    },
+    {
+        "time": "2026-10-10T19:56:07",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7665
+    },
+    {
+        "time": "2026-10-10T20:02:36",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7947
+    },
+    {
+        "time": "2026-10-10T20:02:54",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7778
+    },
+    {
+        "time": "2026-10-10T20:03:05",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7519
+    },
+    {
+        "time": "2026-10-10T20:04:09",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7873
+    },
+    {
+        "time": "2026-10-10T20:05:31",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7813
+    },
+    {
+        "time": "2026-10-10T20:05:41",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7697
+    },
+    {
+        "time": "2026-10-10T20:05:52",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8136
+    },
+    {
+        "time": "2026-10-10T20:07:08",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7803
+    },
+    {
+        "time": "2026-10-10T20:07:19",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7843
+    },
+    {
+        "time": "2026-10-10T20:07:29",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7733
+    },
+    {
+        "time": "2026-10-10T20:07:36",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.4147
+    },
+    {
+        "time": "2026-10-10T20:07:40",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7808
+    },
+    {
+        "time": "2026-10-10T20:14:33",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7631
+    },
+    {
+        "time": "2026-10-10T20:14:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8004
+    },
+    {
+        "time": "2026-10-10T20:14:53",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7993
+    },
+    {
+        "time": "2026-10-10T20:14:58",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.3442
+    },
+    {
+        "time": "2026-10-10T20:15:03",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7939
+    },
+    {
+        "time": "2026-10-10T20:15:13",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.742
+    },
+    {
+        "time": "2026-10-10T20:21:53",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.645
+    },
+    {
+        "time": "2026-10-10T20:22:03",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7611
+    },
+    {
+        "time": "2026-10-10T20:22:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.743
+    },
+    {
+        "time": "2026-10-10T20:22:24",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7776
+    },
+    {
+        "time": "2026-10-10T20:22:34",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7962
+    },
+    {
+        "time": "2026-10-10T20:22:54",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7791
+    },
+    {
+        "time": "2026-10-10T20:23:05",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7821
+    },
+    {
+        "time": "2026-10-10T20:23:15",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7476
+    },
+    {
+        "time": "2026-10-10T20:24:04",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7387
+    },
+    {
+        "time": "2026-10-10T20:24:15",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7791
+    },
+    {
+        "time": "2026-10-10T20:24:25",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7553
+    },
+    {
+        "time": "2026-10-10T20:26:13",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7758
+    },
+    {
+        "time": "2026-10-10T20:26:23",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7759
+    },
+    {
+        "time": "2026-10-10T20:30:01",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.87
+    },
+    {
+        "time": "2026-10-10T20:30:12",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8786
+    },
+    {
+        "time": "2026-10-10T20:30:22",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8739
+    },
+    {
+        "time": "2026-10-10T20:30:32",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8444
+    },
+    {
+        "time": "2026-10-10T20:30:40",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5994
+    },
+    {
+        "time": "2026-10-10T20:30:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8854
+    },
+    {
+        "time": "2026-10-10T20:31:20",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8836
+    },
+    {
+        "time": "2026-10-10T20:31:30",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8776
+    },
+    {
+        "time": "2026-10-10T20:34:01",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8664
+    },
+    {
+        "time": "2026-10-10T20:34:11",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8583
+    },
+    {
+        "time": "2026-10-10T20:34:21",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8716
+    },
+    {
+        "time": "2026-10-10T20:34:31",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8708
+    },
+    {
+        "time": "2026-10-10T20:34:41",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8329
+    },
+    {
+        "time": "2026-10-10T20:34:52",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8607
+    },
+    {
+        "time": "2026-10-10T20:34:58",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.1883
+    },
+    {
+        "time": "2026-10-10T20:39:29",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8489
+    },
+    {
+        "time": "2026-10-10T20:39:29",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8596
+    },
+    {
+        "time": "2026-10-10T20:39:39",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8742
+    },
+    {
+        "time": "2026-10-10T20:39:49",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8635
+    },
+    {
+        "time": "2026-10-10T20:57:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7738
+    },
+    {
+        "time": "2026-10-10T20:57:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7594
+    },
+    {
+        "time": "2026-10-10T20:57:24",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7713
+    },
+    {
+        "time": "2026-10-12T14:34:09",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7464
+    },
+    {
+        "time": "2026-10-12T14:34:19",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6699
+    },
+    {
+        "time": "2026-10-12T14:34:30",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7584
+    },
+    {
+        "time": "2026-10-12T14:34:40",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7276
+    },
+    {
+        "time": "2026-10-12T14:34:58",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7325
+    },
+    {
+        "time": "2026-10-12T14:35:08",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7898
+    },
+    {
+        "time": "2026-10-12T14:35:41",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.1497
+    },
+    {
+        "time": "2026-10-12T14:35:52",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.136
+    },
+    {
+        "time": "2026-10-12T14:36:43",
+        "name": "chandana",
+        "result": "Recognized",
+        "similarity": 0.8745
+    },
+    {
+        "time": "2026-10-12T14:36:53",
+        "name": "chandana",
+        "result": "Recognized",
+        "similarity": 0.8668
+    },
+    {
+        "time": "2026-10-12T14:41:36",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7805
+    },
+    {
+        "time": "2026-10-12T14:41:46",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7594
+    },
+    {
+        "time": "2026-10-12T14:43:19",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7598
+    },
+    {
+        "time": "2026-10-12T14:44:35",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7513
+    },
+    {
+        "time": "2026-10-12T14:44:45",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7755
+    },
+    {
+        "time": "2026-10-12T14:44:56",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7816
+    },
+    {
+        "time": "2026-10-12T14:45:17",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7856
+    },
+    {
+        "time": "2026-10-12T14:45:27",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6663
+    },
+    {
+        "time": "2026-10-12T14:50:37",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7361
+    },
+    {
+        "time": "2026-10-12T14:50:48",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7978
+    },
+    {
+        "time": "2026-10-12T14:50:58",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7238
+    },
+    {
+        "time": "2026-10-12T14:53:48",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7836
+    },
+    {
+        "time": "2026-10-12T14:53:59",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.766
+    },
+    {
+        "time": "2026-10-12T14:55:22",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7189
+    },
+    {
+        "time": "2026-10-12T14:55:34",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7786
+    },
+    {
+        "time": "2026-10-12T14:55:44",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8002
+    },
+    {
+        "time": "2026-10-12T14:55:54",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6245
+    },
+    {
+        "time": "2026-10-12T15:01:59",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7432
+    },
+    {
+        "time": "2026-10-12T15:02:09",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7913
+    },
+    {
+        "time": "2026-10-12T15:02:19",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.785
+    },
+    {
+        "time": "2026-10-12T15:04:17",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6785
+    },
+    {
+        "time": "2026-10-12T15:11:26",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6821
+    },
+    {
+        "time": "2026-10-12T15:11:36",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6954
+    },
+    {
+        "time": "2026-10-12T15:11:46",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.755
+    },
+    {
+        "time": "2026-10-12T15:11:56",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7716
+    },
+    {
+        "time": "2026-10-12T15:12:07",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7706
+    },
+    {
+        "time": "2026-10-12T15:13:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7385
+    },
+    {
+        "time": "2026-10-12T15:13:54",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7451
+    },
+    {
+        "time": "2026-10-12T15:14:04",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.759
+    },
+    {
+        "time": "2026-10-12T15:14:27",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7385
+    },
+    {
+        "time": "2026-10-12T15:14:38",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.767
+    },
+    {
+        "time": "2026-10-12T15:14:49",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7831
+    },
+    {
+        "time": "2026-10-12T15:15:00",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.781
+    },
+    {
+        "time": "2026-10-12T15:20:23",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7662
+    },
+    {
+        "time": "2026-10-12T15:20:34",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.684
+    },
+    {
+        "time": "2026-10-12T15:20:47",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7238
+    },
+    {
+        "time": "2026-10-12T15:21:00",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7699
+    },
+    {
+        "time": "2026-10-12T15:22:29",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7831
+    },
+    {
+        "time": "2026-10-12T15:22:29",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7881
+    },
+    {
+        "time": "2026-10-12T15:22:29",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7713
+    },
+    {
+        "time": "2026-10-12T15:22:40",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7812
+    },
+    {
+        "time": "2026-10-12T15:22:51",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7569
+    },
+    {
+        "time": "2026-10-12T15:23:01",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7715
+    },
+    {
+        "time": "2026-10-12T15:29:40",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7595
+    },
+    {
+        "time": "2026-10-12T15:29:50",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7981
+    },
+    {
+        "time": "2026-10-12T15:30:01",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7462
+    },
+    {
+        "time": "2026-10-12T15:30:11",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7347
+    },
+    {
+        "time": "2026-10-12T15:30:22",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7793
+    },
+    {
+        "time": "2026-10-12T15:30:32",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7743
+    },
+    {
+        "time": "2026-10-12T15:30:42",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6976
+    },
+    {
+        "time": "2026-10-12T15:30:53",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7766
+    },
+    {
+        "time": "2026-10-12T15:45:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7645
+    },
+    {
+        "time": "2026-10-12T15:45:19",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.598
+    },
+    {
+        "time": "2026-10-12T15:45:25",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7339
+    },
+    {
+        "time": "2026-10-12T15:45:34",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5936
+    },
+    {
+        "time": "2026-10-12T15:45:36",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6568
+    },
+    {
+        "time": "2026-10-12T15:45:46",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7438
+    },
+    {
+        "time": "2026-10-12T15:45:49",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.4456
+    },
+    {
+        "time": "2026-10-12T15:45:59",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7491
+    },
+    {
+        "time": "2026-10-12T15:46:09",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7671
+    },
+    {
+        "time": "2026-10-12T15:46:11",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5681
+    },
+    {
+        "time": "2026-10-12T15:46:19",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7579
+    },
+    {
+        "time": "2026-10-12T15:46:24",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.4901
+    },
+    {
+        "time": "2026-10-12T15:46:30",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7584
+    },
+    {
+        "time": "2026-10-12T15:46:40",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.623
+    },
+    {
+        "time": "2026-10-12T15:46:43",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5968
+    },
+    {
+        "time": "2026-10-12T15:48:41",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7755
+    },
+    {
+        "time": "2026-10-12T15:48:46",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5756
+    },
+    {
+        "time": "2026-10-12T15:48:51",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.743
+    },
+    {
+        "time": "2026-10-12T15:49:02",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.701
+    },
+    {
+        "time": "2026-10-12T15:49:05",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.3499
+    },
+    {
+        "time": "2026-10-12T15:49:12",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7413
+    },
+    {
+        "time": "2026-10-12T15:49:22",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7314
+    },
+    {
+        "time": "2026-10-12T15:49:28",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5901
+    },
+    {
+        "time": "2026-10-12T15:49:33",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7286
+    },
+    {
+        "time": "2026-10-12T15:49:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7434
+    },
+    {
+        "time": "2026-10-12T15:53:26",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7749
+    },
+    {
+        "time": "2026-10-12T15:53:31",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5627
+    },
+    {
+        "time": "2026-10-12T15:53:36",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7331
+    },
+    {
+        "time": "2026-10-12T15:53:46",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7769
+    },
+    {
+        "time": "2026-10-17T17:04:25",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.796
+    },
+    {
+        "time": "2026-10-17T17:04:36",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8128
+    },
+    {
+        "time": "2026-10-17T17:05:08",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8006
+    },
+    {
+        "time": "2026-10-17T17:05:12",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.3238
+    },
+    {
+        "time": "2026-10-17T17:22:52",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7714
+    },
+    {
+        "time": "2026-10-17T17:23:03",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6601
+    },
+    {
+        "time": "2026-10-17T17:56:39",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.769
+    },
+    {
+        "time": "2026-10-17T17:56:49",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8348
+    },
+    {
+        "time": "2026-10-17T17:57:16",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8878
+    },
+    {
+        "time": "2026-10-17T18:06:42",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8186
+    },
+    {
+        "time": "2026-10-17T18:06:49",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.4122
+    },
+    {
+        "time": "2026-10-17T18:06:53",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8709
+    },
+    {
+        "time": "2026-10-17T18:07:03",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8539
+    },
+    {
+        "time": "2026-10-17T18:07:04",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.4219
+    },
+    {
+        "time": "2026-10-17T18:07:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8537
+    },
+    {
+        "time": "2026-10-17T18:07:19",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.3425
+    },
+    {
+        "time": "2026-10-17T18:07:24",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.848
+    },
+    {
+        "time": "2026-10-17T18:07:34",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8317
+    },
+    {
+        "time": "2026-10-17T18:07:36",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5982
+    },
+    {
+        "time": "2026-10-17T18:08:47",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8472
+    },
+    {
+        "time": "2026-10-17T18:08:57",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8673
+    },
+    {
+        "time": "2026-10-17T18:08:59",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.3301
+    },
+    {
+        "time": "2026-10-17T18:09:08",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8806
+    },
+    {
+        "time": "2026-10-19T18:07:21",
+        "name": "vinay",
+        "result": "Recognized",
+        "similarity": 0.8118
+    },
+    {
+        "time": "2026-10-19T18:07:22",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5222
+    },
+    {
+        "time": "2026-10-19T18:07:31",
+        "name": "vinay",
+        "result": "Recognized",
+        "similarity": 0.6986
+    },
+    {
+        "time": "2026-10-19T18:07:48",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7469
+    },
+    {
+        "time": "2026-10-19T18:07:58",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7603
+    },
+    {
+        "time": "2026-10-29T14:48:13",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7885
+    },
+    {
+        "time": "2026-10-29T14:48:13",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7071
+    },
+    {
+        "time": "2026-10-29T14:48:20",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5846
+    },
+    {
+        "time": "2026-10-29T14:48:24",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7884
+    },
+    {
+        "time": "2026-10-29T14:48:24",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6923
+    },
+    {
+        "time": "2026-10-29T14:48:34",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7812
+    },
+    {
+        "time": "2026-10-29T14:48:34",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.718
+    },
+    {
+        "time": "2026-10-29T14:48:36",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.2281
+    },
+    {
+        "time": "2026-10-29T14:48:45",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7924
+    },
+    {
+        "time": "2026-10-29T14:48:45",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6802
+    },
+    {
+        "time": "2026-10-29T14:48:46",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.227
+    },
+    {
+        "time": "2026-10-29T14:50:31",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7933
+    },
+    {
+        "time": "2026-10-29T14:50:31",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7198
+    },
+    {
+        "time": "2026-10-29T14:50:35",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.3637
+    },
+    {
+        "time": "2026-10-29T14:50:41",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.8033
+    },
+    {
+        "time": "2026-10-29T14:50:41",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9251
+    },
+    {
+        "time": "2026-10-29T14:50:51",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7907
+    },
+    {
+        "time": "2026-10-29T14:56:26",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7624
+    },
+    {
+        "time": "2026-10-29T14:56:26",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7002
+    },
+    {
+        "time": "2026-10-29T14:56:34",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5656
+    },
+    {
+        "time": "2026-10-29T14:56:37",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7904
+    },
+    {
+        "time": "2026-10-29T14:56:37",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6766
+    },
+    {
+        "time": "2026-10-29T14:56:44",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.6
+    },
+    {
+        "time": "2026-10-29T14:56:47",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.6974
+    },
+    {
+        "time": "2026-10-29T14:56:47",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6725
+    },
+    {
+        "time": "2026-10-29T14:56:58",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7556
+    },
+    {
+        "time": "2026-10-29T14:56:58",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5775
+    },
+    {
+        "time": "2026-10-29T14:56:59",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6176
+    },
+    {
+        "time": "2026-10-29T14:57:46",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6388
+    },
+    {
+        "time": "2026-10-29T14:57:46",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.6504
+    },
+    {
+        "time": "2026-10-29T14:57:53",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5912
+    },
+    {
+        "time": "2026-10-29T14:57:57",
+        "name": "yashaswini",
+        "result": "Recognized",
+        "similarity": 0.7188
+    },
+    {
+        "time": "2026-10-29T14:57:57",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.773
+    },
+    {
+        "time": "2026-10-29T21:38:06",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6761
+    },
+    {
+        "time": "2026-10-29T21:38:16",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.645
+    },
+    {
+        "time": "2026-10-29T21:38:27",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6521
+    },
+    {
+        "time": "2026-10-29T21:38:27",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5836
+    },
+    {
+        "time": "2026-10-29T21:38:37",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7042
+    },
+    {
+        "time": "2026-10-29T21:38:46",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5423
+    },
+    {
+        "time": "2026-10-29T21:38:47",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.715
+    },
+    {
+        "time": "2026-10-29T22:43:35",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7016
+    },
+    {
+        "time": "2026-10-29T22:43:46",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7305
+    },
+    {
+        "time": "2026-10-29T22:44:59",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7437
+    },
+    {
+        "time": "2026-10-29T23:34:50",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5975
+    },
+    {
+        "time": "2026-10-29T23:34:50",
+        "name": "varuna",
+        "result": "Recognized",
+        "similarity": 0.7634
+    },
+    {
+        "time": "2026-10-29T23:35:01",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.4853
+    },
+    {
+        "time": "2026-10-29T23:35:01",
+        "name": "varuna",
+        "result": "Recognized",
+        "similarity": 0.733
+    },
+    {
+        "time": "2026-10-29T23:35:04",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7189
+    },
+    {
+        "time": "2026-10-29T23:35:11",
+        "name": "varuna",
+        "result": "Recognized",
+        "similarity": 0.7405
+    },
+    {
+        "time": "2026-10-29T23:35:14",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.563
+    },
+    {
+        "time": "2026-10-29T23:52:38",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6792
+    },
+    {
+        "time": "2026-10-29T23:52:49",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7201
+    },
+    {
+        "time": "2026-10-29T23:52:59",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6867
+    },
+    {
+        "time": "2026-10-30T19:30:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8194
+    },
+    {
+        "time": "2026-10-30T19:30:53",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8121
+    },
+    {
+        "time": "2026-10-30T19:31:03",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8196
+    },
+    {
+        "time": "2026-10-30T21:29:01",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7471
+    },
+    {
+        "time": "2026-10-30T21:29:02",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.1986
+    },
+    {
+        "time": "2026-10-31T10:18:10",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6774
+    },
+    {
+        "time": "2026-10-31T10:18:20",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7492
+    },
+    {
+        "time": "2026-10-31T10:18:31",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6754
+    },
+    {
+        "time": "2026-10-31T10:18:31",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.4436
+    },
+    {
+        "time": "2026-10-31T10:42:22",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9294
+    },
+    {
+        "time": "2026-10-31T10:42:32",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9487
+    },
+    {
+        "time": "2026-10-31T10:42:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9337
+    },
+    {
+        "time": "2026-10-31T10:42:53",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.781
+    },
+    {
+        "time": "2026-10-31T10:43:04",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9392
+    },
+    {
+        "time": "2026-10-31T10:43:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9304
+    },
+    {
+        "time": "2026-10-31T10:48:12",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9082
+    },
+    {
+        "time": "2026-10-31T10:48:22",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9154
+    },
+    {
+        "time": "2026-10-31T10:48:32",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9124
+    },
+    {
+        "time": "2026-10-31T10:48:42",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8511
+    },
+    {
+        "time": "2026-10-31T10:59:22",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.859
+    },
+    {
+        "time": "2026-10-31T10:59:33",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7763
+    },
+    {
+        "time": "2026-10-31T10:59:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.795
+    },
+    {
+        "time": "2026-10-31T10:59:54",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.894
+    },
+    {
+        "time": "2026-10-31T11:00:04",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9033
+    },
+    {
+        "time": "2026-10-31T11:04:08",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8834
+    },
+    {
+        "time": "2026-10-31T11:04:19",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7444
+    },
+    {
+        "time": "2026-10-31T11:04:30",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8652
+    },
+    {
+        "time": "2026-10-31T11:26:34",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8312
+    },
+    {
+        "time": "2026-10-31T11:26:45",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8867
+    },
+    {
+        "time": "2026-10-31T11:26:55",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8955
+    },
+    {
+        "time": "2026-10-31T11:27:05",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8964
+    },
+    {
+        "time": "2026-10-31T11:27:15",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8784
+    },
+    {
+        "time": "2026-10-31T11:27:26",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8979
+    },
+    {
+        "time": "2026-10-31T11:34:53",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8638
+    },
+    {
+        "time": "2026-10-31T11:34:54",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.0154
+    },
+    {
+        "time": "2026-10-31T11:35:04",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8829
+    },
+    {
+        "time": "2026-10-31T11:35:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8725
+    },
+    {
+        "time": "2026-10-31T11:35:41",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8464
+    },
+    {
+        "time": "2026-10-31T11:35:52",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7529
+    },
+    {
+        "time": "2026-10-31T11:44:36",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6078
+    },
+    {
+        "time": "2026-10-31T11:44:46",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7702
+    },
+    {
+        "time": "2026-10-31T11:45:41",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8591
+    },
+    {
+        "time": "2026-10-31T11:45:52",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7906
+    },
+    {
+        "time": "2026-10-31T11:46:02",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.9043
+    },
+    {
+        "time": "2026-10-31T11:46:04",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5451
+    },
+    {
+        "time": "2026-10-31T11:46:12",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8124
+    },
+    {
+        "time": "2026-10-31T11:46:23",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7579
+    },
+    {
+        "time": "2026-10-31T11:51:44",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8536
+    },
+    {
+        "time": "2026-10-31T11:51:55",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8581
+    },
+    {
+        "time": "2026-10-31T11:53:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8218
+    },
+    {
+        "time": "2026-10-31T11:53:24",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8607
+    },
+    {
+        "time": "2026-10-31T11:53:35",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8458
+    },
+    {
+        "time": "2026-10-31T12:01:58",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8171
+    },
+    {
+        "time": "2026-10-31T12:02:08",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8449
+    },
+    {
+        "time": "2026-10-31T12:02:19",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8534
+    },
+    {
+        "time": "2026-10-31T12:02:30",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.802
+    },
+    {
+        "time": "2026-10-31T12:02:40",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8757
+    },
+    {
+        "time": "2026-10-31T12:03:55",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7212
+    },
+    {
+        "time": "2026-10-31T12:04:05",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8569
+    },
+    {
+        "time": "2026-10-31T12:04:16",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8565
+    },
+    {
+        "time": "2026-10-31T12:05:07",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7795
+    },
+    {
+        "time": "2026-10-31T12:05:17",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8632
+    },
+    {
+        "time": "2026-10-31T12:05:28",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8126
+    },
+    {
+        "time": "2026-10-31T12:09:54",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8228
+    },
+    {
+        "time": "2026-10-31T12:10:04",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8631
+    },
+    {
+        "time": "2026-10-31T12:10:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8609
+    },
+    {
+        "time": "2026-10-31T12:10:25",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8627
+    },
+    {
+        "time": "2026-10-31T12:10:35",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8401
+    },
+    {
+        "time": "2026-10-31T12:16:33",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8296
+    },
+    {
+        "time": "2026-10-31T12:16:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8046
+    },
+    {
+        "time": "2026-10-31T12:16:46",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.3692
+    },
+    {
+        "time": "2026-10-31T12:17:28",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7742
+    },
+    {
+        "time": "2026-10-31T12:17:40",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8472
+    },
+    {
+        "time": "2026-10-31T12:17:50",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8798
+    },
+    {
+        "time": "2026-10-31T12:18:00",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7432
+    },
+    {
+        "time": "2026-10-31T12:18:15",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7763
+    },
+    {
+        "time": "2026-10-31T12:18:25",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8642
+    },
+    {
+        "time": "2026-10-31T12:18:35",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8355
+    },
+    {
+        "time": "2026-10-31T12:18:46",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7395
+    },
+    {
+        "time": "2026-10-31T12:18:56",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.843
+    },
+    {
+        "time": "2026-10-31T12:19:06",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8322
+    },
+    {
+        "time": "2026-10-31T12:19:17",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6911
+    },
+    {
+        "time": "2026-10-31T12:19:51",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.819
+    },
+    {
+        "time": "2026-10-31T12:20:02",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8524
+    },
+    {
+        "time": "2026-10-31T12:20:38",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7828
+    },
+    {
+        "time": "2026-10-31T12:20:48",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8301
+    },
+    {
+        "time": "2026-10-31T12:20:58",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8602
+    },
+    {
+        "time": "2026-10-31T12:21:09",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8506
+    },
+    {
+        "time": "2026-10-31T12:21:19",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8553
+    },
+    {
+        "time": "2026-10-31T12:21:30",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8474
+    },
+    {
+        "time": "2026-10-31T12:24:32",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7556
+    },
+    {
+        "time": "2026-10-31T12:24:42",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8514
+    },
+    {
+        "time": "2026-10-31T12:24:52",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.837
+    },
+    {
+        "time": "2026-10-31T12:28:18",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8738
+    },
+    {
+        "time": "2026-10-31T12:28:28",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8708
+    },
+    {
+        "time": "2026-10-31T12:28:38",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8712
+    },
+    {
+        "time": "2026-10-31T12:29:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7696
+    },
+    {
+        "time": "2026-10-31T12:29:25",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8278
+    },
+    {
+        "time": "2026-10-31T12:29:58",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7424
+    },
+    {
+        "time": "2026-10-31T12:30:09",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8122
+    },
+    {
+        "time": "2026-10-31T12:31:34",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8329
+    },
+    {
+        "time": "2026-10-31T12:31:45",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8023
+    },
+    {
+        "time": "2026-10-31T12:33:15",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.842
+    },
+    {
+        "time": "2026-10-31T12:33:25",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8387
+    },
+    {
+        "time": "2026-10-31T12:41:55",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6932
+    },
+    {
+        "time": "2026-10-31T12:42:05",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7966
+    },
+    {
+        "time": "2026-10-31T12:42:16",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8775
+    },
+    {
+        "time": "2026-10-31T12:42:27",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8359
+    },
+    {
+        "time": "2026-10-31T12:42:37",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8031
+    },
+    {
+        "time": "2026-10-31T12:43:54",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8603
+    },
+    {
+        "time": "2026-10-31T12:44:05",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8317
+    },
+    {
+        "time": "2026-10-31T12:44:15",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7639
+    },
+    {
+        "time": "2026-10-31T12:44:25",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8797
+    },
+    {
+        "time": "2026-10-31T12:44:36",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8427
+    },
+    {
+        "time": "2026-10-31T12:44:46",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8393
+    },
+    {
+        "time": "2026-10-31T12:44:56",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8429
+    },
+    {
+        "time": "2026-10-31T13:04:01",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8291
+    },
+    {
+        "time": "2026-10-31T13:04:01",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.3058
+    },
+    {
+        "time": "2026-10-31T13:04:11",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8744
+    },
+    {
+        "time": "2026-10-31T13:04:21",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8314
+    },
+    {
+        "time": "2026-10-31T13:04:32",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7024
+    },
+    {
+        "time": "2026-10-31T13:04:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8625
+    },
+    {
+        "time": "2026-10-31T13:04:53",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8079
+    },
+    {
+        "time": "2026-10-31T13:13:23",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.757
+    },
+    {
+        "time": "2026-10-31T13:13:34",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.828
+    },
+    {
+        "time": "2026-10-31T13:13:44",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7674
+    },
+    {
+        "time": "2026-10-31T13:13:54",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.853
+    },
+    {
+        "time": "2026-10-31T13:14:05",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8042
+    },
+    {
+        "time": "2026-10-31T13:14:15",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.528
+    },
+    {
+        "time": "2026-10-31T13:16:21",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.627
+    },
+    {
+        "time": "2026-10-31T13:16:23",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5885
+    },
+    {
+        "time": "2026-10-31T13:16:31",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6929
+    },
+    {
+        "time": "2026-10-31T13:16:40",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5253
+    },
+    {
+        "time": "2026-10-31T13:16:42",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7842
+    },
+    {
+        "time": "2026-10-31T13:16:52",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7465
+    },
+    {
+        "time": "2026-10-31T13:17:03",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8454
+    },
+    {
+        "time": "2026-10-31T13:40:47",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.824
+    },
+    {
+        "time": "2026-10-31T13:40:57",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8793
+    },
+    {
+        "time": "2026-10-31T13:41:08",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.866
+    },
+    {
+        "time": "2026-10-31T13:41:18",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8467
+    },
+    {
+        "time": "2026-10-31T13:41:31",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8418
+    },
+    {
+        "time": "2026-10-31T13:41:42",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8096
+    },
+    {
+        "time": "2026-10-31T13:42:29",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8517
+    },
+    {
+        "time": "2026-10-31T13:42:40",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8311
+    },
+    {
+        "time": "2026-10-31T13:42:50",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8265
+    },
+    {
+        "time": "2026-10-31T13:43:01",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8022
+    },
+    {
+        "time": "2026-10-31T13:43:11",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8174
+    },
+    {
+        "time": "2026-10-31T13:43:22",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8409
+    },
+    {
+        "time": "2026-10-31T13:43:32",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8385
+    },
+    {
+        "time": "2026-10-31T14:02:44",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7928
+    },
+    {
+        "time": "2026-10-31T14:02:54",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8225
+    },
+    {
+        "time": "2026-10-31T14:03:05",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8328
+    },
+    {
+        "time": "2026-10-31T14:03:15",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.823
+    },
+    {
+        "time": "2026-10-31T14:13:17",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.76
+    },
+    {
+        "time": "2026-10-31T14:13:28",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8031
+    },
+    {
+        "time": "2026-10-31T14:13:38",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8321
+    },
+    {
+        "time": "2026-10-31T14:13:48",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7501
+    },
+    {
+        "time": "2026-11-01T20:18:14",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6272
+    },
+    {
+        "time": "2026-11-01T20:18:25",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6407
+    },
+    {
+        "time": "2026-11-01T20:18:26",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5576
+    },
+    {
+        "time": "2026-11-10T12:09:19",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5273
+    },
+    {
+        "time": "2026-11-10T12:09:20",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6648
+    },
+    {
+        "time": "2026-11-10T12:09:31",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.707
+    },
+    {
+        "time": "2026-11-10T12:09:41",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7632
+    },
+    {
+        "time": "2026-11-10T12:09:52",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7558
+    },
+    {
+        "time": "2026-11-10T12:10:03",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7533
+    },
+    {
+        "time": "2026-11-10T12:10:13",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7184
+    },
+    {
+        "time": "2026-11-10T12:13:57",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7198
+    },
+    {
+        "time": "2026-11-10T12:14:07",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7552
+    },
+    {
+        "time": "2026-11-10T12:44:47",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6599
+    },
+    {
+        "time": "2026-11-10T12:44:49",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5697
+    },
+    {
+        "time": "2026-11-10T12:44:58",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7872
+    },
+    {
+        "time": "2026-11-10T12:45:08",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7994
+    },
+    {
+        "time": "2026-11-10T12:45:16",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5798
+    },
+    {
+        "time": "2026-11-13T20:31:12",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7385
+    },
+    {
+        "time": "2026-11-13T20:31:18",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5039
+    },
+    {
+        "time": "2026-11-13T20:31:22",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7462
+    },
+    {
+        "time": "2026-11-13T20:31:29",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.4348
+    },
+    {
+        "time": "2026-11-13T20:31:32",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8423
+    },
+    {
+        "time": "2026-11-13T20:31:43",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7803
+    },
+    {
+        "time": "2026-11-13T20:31:53",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.8478
+    },
+    {
+        "time": "2026-11-13T20:32:03",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7825
+    },
+    {
+        "time": "2026-11-13T20:32:16",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5955
+    },
+    {
+        "time": "2026-11-13T20:32:18",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7838
+    },
+    {
+        "time": "2026-11-13T20:32:28",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7212
+    },
+    {
+        "time": "2026-11-13T20:32:38",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.6604
+    },
+    {
+        "time": "2026-11-13T20:32:48",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7194
+    },
+    {
+        "time": "2026-11-13T20:32:58",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7979
+    },
+    {
+        "time": "2026-11-13T20:33:09",
+        "name": "yuktha",
+        "result": "Recognized",
+        "similarity": 0.7092
+    },
+    {
+        "time": "2026-11-13T20:35:06",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.5573
+    },
+    {
+        "time": "2026-11-13T20:35:07",
+        "name": "basavaraj",
+        "result": "Recognized",
+        "similarity": 0.6438
+    },
+    {
+        "time": "2026-11-13T20:35:18",
+        "name": "basavaraj",
+        "result": "Recognized",
+        "similarity": 0.6605
+    },
+    {
+        "time": "2026-11-13T20:35:19",
+        "name": "Unknown",
+        "result": "Unknown",
+        "similarity": 0.4556
+    }
+]

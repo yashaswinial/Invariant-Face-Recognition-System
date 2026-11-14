@@ -1,0 +1,38 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Database files and backups
+*.sql
+*.dump
+*.bak
+
+# Face datasets and private user data
+dataset/
+datasets/
+face_data/
+uploads/
+*.npy
+*.npz
+
+# Generated files
+.DS_Store
+Thumbs.db

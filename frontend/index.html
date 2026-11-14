@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invariant Face Recognition System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         AUTHENTICATION SCREEN
+    ========================================== -->
+
+    <section id="authScreen" class="auth-screen">
+
+        <div class="auth-card">
+
+            <h1>Invariant Face Recognition</h1>
+            <p>Create an account or log in to continue.</p>
+
+            <!-- AUTH TABS -->
+
+            <div class="auth-tabs" id="authTabs">
+
+                <button
+                    type="button"
+                    id="showLogin"
+                    class="btn primary">
+                    Login
+                </button>
+
+                <button
+                    type="button"
+                    id="showRegister"
+                    class="btn neutral">
+                    Create Account
+                </button>
+
+            </div>
+
+
+            <!-- =====================================
+                 LOGIN FORM
+            ====================================== -->
+
+            <form id="loginForm">
+
+                <h2>Welcome Back</h2>
+
+                <label for="loginEmail">Email</label>
+
+                <input
+                    id="loginEmail"
+                    type="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="loginPassword">Password</label>
+
+                <input
+                    id="loginPassword"
+                    type="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <div style="text-align: right; margin-bottom: 12px;">
+
+                    <a
+                        href="#"
+                        id="showForgotPassword"
+                        style="color: #2563eb; text-decoration: none; font-size: 14px;">
+
+                        Forgot Password?
+
+                    </a>
+
+                </div>
+
+                <button
+                    class="btn primary full-width"
+                    type="submit">
+
+                    Login
+
+                </button>
+
+                <p id="loginMessage" class="notice"></p>
+
+            </form>
+
+
+            <!-- =====================================
+                 FORGOT PASSWORD FORM
+            ====================================== -->
+
+            <form
+                id="forgotPasswordForm"
+                style="display: none;">
+
+                <h2>Forgot Password?</h2>
+
+                <p style="color: #64748b; font-size: 14px; margin-bottom: 16px;">
+
+                    Enter your registered email address.
+                    We will send you a password reset OTP.
+
+                </p>
+
+                <label for="forgotEmail">Email</label>
+
+                <input
+                    id="forgotEmail"
+                    type="email"
+                    placeholder="Enter your registered email"
+                    required
+                >
+
+                <button
+                    class="btn primary full-width"
+                    type="submit">
+
+                    Send OTP
+
+                </button>
+
+                <div style="margin-top: 12px; text-align: center;">
+
+                    <a
+                        href="#"
+                        class="backToLogin"
+                        style="color: #2563eb; font-size: 14px; text-decoration: none;">
+
+                        Back to Login
+
+                    </a>
+
+                </div>
+
+                <p id="forgotMessage" class="notice"></p>
+
+            </form>
+
+
+            <!-- =====================================
+                 RESET PASSWORD FORM
+            ====================================== -->
+
+            <form
+                id="resetPasswordForm"
+                style="display: none;">
+
+                <h2>Reset Password</h2>
+
+                <p style="color: #64748b; font-size: 14px; margin-bottom: 16px;">
+
+                    Enter the OTP sent to your email
+                    and create a new password.
+
+                </p>
+
+                <label for="resetToken">OTP</label>
+
+                <input
+                    id="resetToken"
+                    type="text"
+                    placeholder="Enter 6-digit OTP"
+                    inputmode="numeric"
+                    maxlength="6"
+                    pattern="[0-9]{6}"
+                    required
+                >
+
+                <label for="newPassword">New Password</label>
+
+                <input
+                    id="newPassword"
+                    type="password"
+                    placeholder="Enter new password"
+                    minlength="8"
+                    required
+                >
+
+                <label for="confirmPassword">Confirm New Password</label>
+
+                <input
+                    id="confirmPassword"
+                    type="password"
+                    placeholder="Confirm new password"
+                    minlength="8"
+                    required
+                >
+
+                <button
+                    class="btn primary full-width"
+                    type="submit">
+
+                    Update Password
+
+                </button>
+
+                <div style="margin-top: 12px; text-align: center;">
+
+                    <a
+                        href="#"
+                        class="backToLogin"
+                        style="color: #2563eb; font-size: 14px; text-decoration: none;">
+
+                        Back to Login
+
+                    </a>
+
+                </div>
+
+                <p id="resetMessage" class="notice"></p>
+
+            </form>
+
+
+            <!-- =====================================
+                 ACCOUNT REGISTRATION FORM
+            ====================================== -->
+
+            <form
+                id="accountForm"
+                style="display: none;">
+
+                <h2>Create Account</h2>
+
+                <label for="accountName">Full Name</label>
+
+                <input
+                    id="accountName"
+                    type="text"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="accountEmail">Email</label>
+
+                <input
+                    id="accountEmail"
+                    type="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="accountPassword">Password</label>
+
+                <input
+                    id="accountPassword"
+                    type="password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    required
+                >
+
+
+                <!-- FACE REGISTRATION -->
+
+                <div class="signup-face-section">
+
+                    <h3>Face Registration</h3>
+
+                    <p>
+                        Position your face inside the camera
+                        and capture five samples.
+                    </p>
+
+                    <video
+                        id="signupVideo"
+                        autoplay
+                        playsinline
+                        muted
+                        style="width: 100%; max-width: 400px; display: none;">
+
+                    </video>
+
+                    <canvas
+                        id="signupCanvas"
+                        style="display: none;">
+
+                    </canvas>
+
+
+                    <div class="button-row">
+
+                        <button
+                            type="button"
+                            id="startSignupCamera"
+                            class="btn primary">
+
+                            Start Camera
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="captureSignupFace"
+                            class="btn neutral"
+                            disabled>
+
+                            Capture Sample
+
+                        </button>
+
+                        <button
+                            type="button"
+                            id="stopSignupCamera"
+                            class="btn danger"
+                            disabled>
+
+                            Stop Camera
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- SAMPLE GRID -->
+
+                    <div
+                        class="sample-grid"
+                        id="signupSampleGrid">
+
+                        <div class="sample-slot" data-sample="1">
+                            📷<span>1</span>
+                        </div>
+
+                        <div class="sample-slot" data-sample="2">
+                            📷<span>2</span>
+                        </div>
+
+                        <div class="sample-slot" data-sample="3">
+                            📷<span>3</span>
+                        </div>
+
+                        <div class="sample-slot" data-sample="4">
+                            📷<span>4</span>
+                        </div>
+
+                        <div class="sample-slot" data-sample="5">
+                            📷<span>5</span>
+                        </div>
+
+                    </div>
+
+
+                    <p id="signupCaptureStatus">
+                        Start the camera to begin.
+                    </p>
+
+                    <p>
+                        Samples captured:
+                        <strong id="signupSampleCount">0 / 5</strong>
+                    </p>
+
+
+                    <button
+                        type="button"
+                        id="resetSignupSamples"
+                        class="btn neutral">
+
+                        Retake Samples
+
+                    </button>
+
+                </div>
+
+
+                <button
+                    class="btn primary full-width"
+                    type="submit"
+                    id="signupSubmitButton"
+                    disabled>
+
+                    Create Account
+
+                </button>
+
+                <p id="accountMessage" class="notice"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         DASHBOARD SCREEN
+    ========================================== -->
+
+    <div id="dashboardScreen" style="display: none;">
+
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div class="brand">
+
+                <div class="brand-icon">◎</div>
+
+                <h2>Invariant Face Recognition System</h2>
+
+            </div>
+
+
+            <div class="profile">
+
+                <span class="avatar">Y</span>
+
+                <span>yuktha</span>
+
+                <button
+                    type="button"
+                    id="logoutButton"
+                    class="logout-button">
+
+                    Logout
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <nav>
+
+                <a class="nav-link active" href="#dashboard">
+                    ▦ Dashboard
+                </a>
+
+                <a class="nav-link" href="#register">
+                    ♙ Register Person
+                </a>
+
+                <a class="nav-link" href="#recognition">
+                    ▣ Live Recognition
+                </a>
+
+                <a class="nav-link" href="#database">
+                    ▤ Face Database
+                </a>
+
+                <a class="nav-link" href="#activity">
+                    ◷ Activity Log
+                </a>
+
+                <a class="nav-link" href="#settings">
+                    ⚙ Settings
+                </a>
+
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content" id="dashboard">
+
+
+            <!-- STATISTICS -->
+
+            <section class="stats-grid">
+
+                <article class="stat-card blue">
+
+                    <div class="stat-icon">♟</div>
+
+                    <div>
+                        <h2 id="totalUsers">0</h2>
+                        <p>Registered People</p>
+                    </div>
+
+                </article>
+
+
+                <article class="stat-card green">
+
+                    <div class="stat-icon">✓</div>
+
+                    <div>
+                        <h2 id="successfulRecognitions">0</h2>
+                        <p>Successful Recognitions</p>
+                    </div>
+
+                </article>
+
+
+                <article class="stat-card red">
+
+                    <div class="stat-icon">×</div>
+
+                    <div>
+                        <h2 id="unknownAttempts">0</h2>
+                        <p>Unknown Attempts</p>
+                    </div>
+
+                </article>
+
+
+                <article class="stat-card yellow">
+
+                    <div class="stat-icon">◷</div>
+
+                    <div>
+                        <h2 id="todayActivity">0</h2>
+                        <p>Today's Activity</p>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+
+            <!-- CONTENT GRID -->
+
+            <section class="content-grid">
+
+
+                <!-- LIVE RECOGNITION -->
+
+                <article
+                    class="panel recognition-panel"
+                    id="recognition">
+
+                    <div class="panel-heading">
+
+                        <h2>▣ Live Face Recognition</h2>
+
+                        <span class="status-pill">
+                            <i></i> Camera Ready
+                        </span>
+
+                    </div>
+
+
+                    <div class="camera-feed">
+
+                        <img
+                            id="cameraFeed"
+                            src=""
+                            alt="Live webcam feed"
+                            style="display: none;"
+                        />
+
+                        <div id="cameraPlaceholder">
+                            <p>Camera is currently stopped</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="result-grid">
+
+                        <div class="result-card">
+
+                            <span class="result-check">✓</span>
+
+                            <div>
+
+                                <h3 id="recognitionStatus">
+                                    Waiting for recognition
+                                </h3>
+
+                                <p>
+                                    Name:
+                                    <strong id="recognizedName">—</strong>
+                                </p>
+
+                                <p>
+                                    Similarity:
+                                    <strong id="similarityScore">—</strong>
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="liveness-card">
+
+                            <span class="liveness-badge">
+                                ◉ Liveness
+                            </span>
+
+                            <p id="livenessStatus">
+                                Not verified
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="button-row">
+
+                        <button
+                            class="btn primary"
+                            id="startRecognition">
+
+                            ▶ Start Recognition
+
+                        </button>
+
+                        <button
+                            class="btn danger"
+                            id="stopRecognition">
+
+                            ■ Stop
+
+                        </button>
+
+                        <button
+                            class="btn neutral"
+                            id="clearRecognition">
+
+                            ♲ Clear
+
+                        </button>
+
+                    </div>
+
+
+                    <p class="notice" id="appMessage">
+                        Frontend preview mode — backend not connected yet.
+                    </p>
+
+                </article>
+
+
+
+                <!-- RIGHT COLUMN -->
+
+                <div class="right-column">
+
+
+                    <!-- REGISTER PERSON -->
+
+                    <article class="panel" id="register">
+
+                        <div class="panel-heading">
+
+                            <h2>♙ Register New Person</h2>
+
+                        </div>
+
+
+                        <form id="registrationForm">
+
+                            <label for="personName">
+                                Person Name
+                            </label>
+
+                            <input
+                                id="personName"
+                                type="text"
+                                placeholder="Enter name (e.g., yuktha)"
+                                required
+                            >
+
+
+                            <label>Automatic Capture</label>
+
+
+                            <div class="sample-grid">
+
+                                <div class="sample-slot">
+                                    📷<span>1</span>
+                                </div>
+
+                                <div class="sample-slot">
+                                    📷<span>2</span>
+                                </div>
+
+                                <div class="sample-slot">
+                                    📷<span>3</span>
+                                </div>
+
+                                <div class="sample-slot">
+                                    📷<span>4</span>
+                                </div>
+
+                                <div class="sample-slot">
+                                    📷<span>5</span>
+                                </div>
+
+                            </div>
+
+
+                            <video
+                                id="registrationVideo"
+                                autoplay
+                                playsinline
+                                muted
+                                style="width: 100%; max-width: 480px; display: none;">
+
+                            </video>
+
+                            <canvas
+                                id="registrationCanvas"
+                                style="display: none;">
+
+                            </canvas>
+
+
+                            <p id="captureStatus">
+                                Ready to register.
+                            </p>
+
+                            <p>
+                                Samples captured:
+                                <strong id="sampleCount">0 / 5</strong>
+                            </p>
+
+
+                            <button
+                                class="btn primary full-width"
+                                type="submit">
+
+                                Register Face
+
+                            </button>
+
+
+                            <p
+                                class="notice"
+                                id="registrationMessage">
+
+                                Enter a name and click Register Face.
+
+                            </p>
+
+                        </form>
+
+                    </article>
+
+
+
+                    <!-- RECENT ACTIVITY -->
+
+                    <article class="panel" id="activity">
+
+                        <div class="panel-heading">
+
+                            <h2>◷ Recent Activity</h2>
+
+                            <a href="#activity">View All →</a>
+
+                        </div>
+
+
+                        <div class="table-wrapper">
+
+                            <table>
+
+                                <thead>
+
+                                    <tr>
+                                        <th>Time</th>
+                                        <th>Name</th>
+                                        <th>Result</th>
+                                        <th>Score</th>
+                                    </tr>
+
+                                </thead>
+
+
+                                <tbody id="activityTable">
+
+                                    <tr>
+                                        <td colspan="4" class="empty-state">
+                                            No activity recorded yet.
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- FACE DATABASE -->
+
+                    <article class="panel" id="database">
+
+                        <div class="panel-heading">
+
+                            <h2>▤ Face Database</h2>
+
+                        </div>
+
+                        <p class="muted">
+                            Registered identities will appear here
+                            when the backend is connected.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

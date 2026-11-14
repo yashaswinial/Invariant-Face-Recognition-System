@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Invariant Face Recognition</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        .admin-layout {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        .admin-sidebar {
+            width: 240px;
+            flex-shrink: 0;
+            padding: 24px 16px;
+            background: #172033;
+            color: #fff;
+        }
+
+        .admin-brand {
+            margin-bottom: 30px;
+            font-size: 19px;
+            font-weight: 700;
+        }
+
+        .admin-nav {
+            display: grid;
+            gap: 8px;
+        }
+
+        .admin-nav a {
+            display: block;
+            padding: 12px;
+            border-radius: 8px;
+            color: #dbe4f0;
+            text-decoration: none;
+        }
+
+        .admin-nav a:hover,
+        .admin-nav a.active {
+            background: #30415f;
+            color: #fff;
+        }
+
+        .admin-main {
+            flex: 1;
+            min-width: 0;
+            padding: 24px;
+            background: #f5f7fb;
+        }
+
+        .admin-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 28px;
+            flex-wrap: wrap;
+        }
+
+        .admin-profile {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .admin-avatar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: #dbeafe;
+            color: #1d4ed8;
+            font-weight: 700;
+        }
+
+        .admin-section {
+            margin-bottom: 32px;
+            scroll-margin-top: 20px;
+        }
+
+        .admin-section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+
+        .admin-stats {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .admin-stat-card {
+            padding: 20px;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            background: #fff;
+        }
+
+        .admin-stat-card p {
+            margin: 0 0 10px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .admin-stat-card h3 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .admin-panel {
+            padding: 20px;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            background: #fff;
+        }
+
+        .admin-table-wrapper {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        .admin-table th,
+        .admin-table td {
+            padding: 13px 12px;
+            border-bottom: 1px solid #e5e7eb;
+            white-space: nowrap;
+        }
+
+        .admin-table th {
+            background: #f8fafc;
+            color: #475569;
+            font-size: 13px;
+        }
+
+        .admin-message {
+            margin-top: 12px;
+            color: #475569;
+            font-size: 14px;
+        }
+
+        .admin-message.error {
+            color: #b91c1c;
+        }
+
+        .admin-message.success {
+            color: #15803d;
+        }
+
+        .admin-button {
+            padding: 9px 14px;
+            border: 0;
+            border-radius: 7px;
+            background: #2563eb;
+            color: #fff;
+            cursor: pointer;
+        }
+
+        .admin-button:hover {
+            background: #1d4ed8;
+        }
+
+        .admin-button.secondary {
+            background: #e2e8f0;
+            color: #1e293b;
+        }
+
+        .admin-button.danger {
+            background: #dc2626;
+        }
+
+        .admin-button:disabled {
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        .admin-camera {
+            position: relative;
+            width: 100%;
+            max-width: 850px;
+            min-height: 280px;
+            margin: 0 auto 18px;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #111827;
+        }
+
+        .admin-camera video,
+        .admin-camera img {
+            display: block;
+            width: 100%;
+            max-height: 520px;
+            object-fit: contain;
+        }
+
+        .admin-camera-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 280px;
+            padding: 20px;
+            color: #cbd5e1;
+            text-align: center;
+        }
+
+        .admin-camera-controls {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .admin-recognition-result {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+        }
+
+        .admin-result-item {
+            padding: 15px;
+            border-radius: 8px;
+            background: #f8fafc;
+        }
+
+        .admin-result-item p {
+            margin: 0 0 8px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        .admin-result-item strong {
+            overflow-wrap: anywhere;
+        }
+
+        .admin-badge {
+            display: inline-block;
+            padding: 4px 9px;
+            border-radius: 20px;
+            background: #e2e8f0;
+            color: #334155;
+            font-size: 12px;
+        }
+
+        .admin-badge.admin {
+            background: #dbeafe;
+            color: #1d4ed8;
+        }
+
+        .admin-badge.inactive,
+        .admin-badge.high {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .admin-badge.medium {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .admin-badge.low,
+        .admin-badge.active {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .admin-empty {
+            padding: 22px;
+            color: #64748b;
+            text-align: center;
+        }
+
+        @media (max-width: 1000px) {
+            .admin-stats {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 700px) {
+            .admin-layout {
+                display: block;
+            }
+
+            .admin-sidebar {
+                width: auto;
+            }
+
+            .admin-nav {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .admin-main {
+                padding: 16px;
+            }
+
+            .admin-recognition-result {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .admin-stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="admin-layout">
+
+    <aside class="admin-sidebar">
+        <div class="admin-brand">Invariant Face Recognition</div>
+
+        <nav class="admin-nav" aria-label="Admin navigation">
+            <a href="#dashboard" class="active">Overview</a>
+            <a href="#users">User Management</a>
+            <a href="#faces">Face Database</a>
+            <a href="#security">Security Monitoring</a>
+        </nav>
+    </aside>
+
+    <main class="admin-main">
+
+        <header class="admin-header">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Manage users, recognition records, and security events.</p>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar" id="adminAvatar">A</div>
+                <div>
+                    <strong id="adminName">Administrator</strong>
+                    <div><small>Administrator</small></div>
+                </div>
+                <button type="button"
+                        class="admin-button secondary"
+                        id="logoutButton">
+                    Logout
+                </button>
+            </div>
+        </header>
+
+        <!-- 1. OVERVIEW -->
+        <section id="dashboard" class="admin-section">
+            <div class="admin-section-header">
+                <div>
+                    <h2>Overview</h2>
+                    <p>Summary of system activity.</p>
+                </div>
+            </div>
+
+            <div class="admin-stats">
+                <article class="admin-stat-card">
+                    <p>Total Users</p>
+                    <h3 id="totalUsers">—</h3>
+                </article>
+
+                <article class="admin-stat-card">
+                    <p>Successful Recognitions</p>
+                    <h3 id="successfulRecognitions">—</h3>
+                </article>
+
+                <article class="admin-stat-card">
+                    <p>Unknown Attempts</p>
+                    <h3 id="unknownAttempts">—</h3>
+                </article>
+
+                <article class="admin-stat-card">
+                    <p>Today's Activity</p>
+                    <h3 id="todayActivity">—</h3>
+                </article>
+            </div>
+
+            <p id="adminMessage"
+               class="admin-message"
+               role="status"></p>
+        </section>
+
+        <!-- 2. USER MANAGEMENT -->
+        <section id="users" class="admin-section">
+            <div class="admin-section-header">
+                <div>
+                    <h2>User Management</h2>
+                    <p>View registered accounts and their status.</p>
+                </div>
+
+                <button type="button"
+                        class="admin-button"
+                        id="refreshUsers">
+                    Refresh Users
+                </button>
+            </div>
+
+            <div class="admin-panel">
+                <div class="admin-table-wrapper">
+                    <table class="admin-table">
+                        <thead>
+                        <tr>
+                            <th>User ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Created At</th>
+                        </tr>
+                        </thead>
+
+                        <tbody id="adminUsersTable">
+                        <tr>
+                            <td colspan="6" class="admin-empty">
+                                User data will appear here.
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p id="usersMessage"
+                   class="admin-message"
+                   role="status"></p>
+            </div>
+        </section>
+
+       
+
+
+        <!-- 4. FACE DATABASE -->
+        <section id="faces" class="admin-section">
+            <div class="admin-section-header">
+                <div>
+                    <h2>Face Database</h2>
+                    <p>View registered face records.</p>
+                </div>
+
+                <button type="button"
+                        class="admin-button"
+                        id="refreshFaces">
+                    Refresh Face Database
+                </button>
+            </div>
+
+            <div class="admin-panel">
+                <div class="admin-table-wrapper">
+                    <table class="admin-table">
+                        <thead>
+                        <tr>
+                            <th>Person ID</th>
+                            <th>Name</th>
+                            <th>User ID</th>
+                            <th>Registered At</th>
+                            <th>Sample Count</th>
+                        </tr>
+                        </thead>
+
+                        <tbody id="adminFacesTable">
+                        <tr>
+                            <td colspan="5" class="admin-empty">
+                                Face records will appear here.
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p id="facesMessage"
+                   class="admin-message"
+                   role="status"></p>
+            </div>
+        </section>
+
+        <!-- 5. SECURITY MONITORING -->
+        <section id="security" class="admin-section">
+            <div class="admin-section-header">
+                <div>
+                    <h2>Security Monitoring</h2>
+                    <p>Review failed logins and suspicious events.</p>
+                </div>
+
+                <button type="button"
+                        class="admin-button"
+                        id="refreshSecurity">
+                    Refresh Security Events
+                </button>
+            </div>
+
+            <div class="admin-panel">
+                <div class="admin-table-wrapper">
+                    <table class="admin-table">
+                        <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Event Type</th>
+                            <th>Severity</th>
+                            <th>Details</th>
+                        </tr>
+                        </thead>
+
+                        <tbody id="adminSecurityTable">
+                        <tr>
+                            <td colspan="4" class="admin-empty">
+                                Security events will appear here.
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p id="securityMessage"
+                   class="admin-message"
+                   role="status"></p>
+            </div>
+        </section>
+
+    </main>
+</div>
+
+<script src="js/admin.js"></script>
+</body>
+</html>
